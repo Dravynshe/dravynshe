@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=C9D1D9&center=true&vCenter=true&width=700&lines=Fainshe;Builder+of+quiet+systems+and+noisy+ideas;Code%2C+design%2C+and+a+little+bit+of+anime" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=C9D1D9&center=true&vCenter=true&width=700&lines=Dravynshe;Builder+of+quiet+systems+and+noisy+ideas;Code%2C+design%2C+and+a+little+bit+of+anime" alt="Typing SVG" />
 
 <br/>
 
